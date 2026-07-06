@@ -26,14 +26,13 @@ export default function Nav() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        scrolled ? 'glass' : 'bg-transparent border-b border-transparent'
-      }`}
-    >
+      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${scrolled ? 'glass' : 'bg-transparent border-b border-transparent'
+        }`}
+>
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <a href="#top" className="flex items-center gap-2 font-display text-sm font-semibold text-ink">
           <Terminal size={16} className="text-cyan" />
-          rohan<span className="text-cyan">.</span>battepati
+          Rohan<span className="text-cyan">.</span>Battepati
         </a>
 
         <nav className="hidden items-center gap-7 md:flex">

@@ -6,7 +6,7 @@ import { ArrowDown, Download, Github, Linkedin, Code2 } from 'lucide-react';
 import Image from 'next/image';
 import NetworkBackground from './NetworkBackground';
 
-const ROLES = ['Data Scientist', 'ML Engineer', 'Python Developer', 'Backend Developer'];
+const ROLES = ['Data Scientist', 'ML Engineer', 'Python Developer'];
 
 function useTypewriter(words: string[]) {
   const [text, setText] = useState('');
@@ -64,7 +64,7 @@ export default function Hero() {
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-surface-border bg-surface px-3.5 py-1.5">
             <span className="h-1.5 w-1.5 animate-pulse-slow rounded-full bg-emerald" />
             <span className="font-mono text-xs tracking-wide text-ink-muted">
-              Open to Application Support &amp; Python Developer roles
+              Open to  Data science roles
             </span>
           </div>
 
@@ -73,7 +73,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-4 font-display text-xl text-ink-muted sm:text-2xl">
-            I build <span className="text-gradient font-semibold">{typed}</span>
+            Aspiring <span className="text-gradient font-semibold"> {typed}</span>
             <span className="ml-0.5 inline-block h-6 w-[2px] translate-y-1 animate-pulse-slow bg-cyan" />
           </p>
 
